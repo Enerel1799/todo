@@ -1,0 +1,79 @@
+#t {
+  display: flex;
+  justify-content: center;
+}
+#brdr {
+  border: 2px solid;
+  width: 350px;
+  border-radius: 10px;
+}
+#top {
+  font-size: 30px;
+  font-weight: 600;
+  display: flex;
+  justify-content: center;
+  padding-top: 10px;
+}
+#add {
+  display: flex;
+  justify-content: center;
+  gap: 7px;
+  padding-top: 10px;
+}
+#write {
+  width: 230px;
+}
+#btn {
+  background-color: rgba(98, 157, 252, 0.618);
+}
+#options {
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  padding-left: 33px;
+  padding-top: 15px;
+}
+.all {
+  border: 1px solid;
+  border-radius: 3px;
+  background-color: rgba(209, 209, 209, 0.614);
+  font-size: 15px;
+  padding: 3px;
+}
+.active {
+  border: 1px solid;
+  border-radius: 3px;
+  background-color: rgba(209, 209, 209, 0.614);
+  font-size: 15px;
+  padding: 3px;
+}
+.complete {
+  border: 1px solid;
+  border-radius: 3px;
+  background-color: rgba(209, 209, 209, 0.614);
+  font-size: 15px;
+  padding: 3px;
+}
+#tasks {
+  display: flex;
+  justify-content: center;
+  padding-top: 15px;
+  color: rgb(73, 73, 73);
+}
+#pwrd {
+  display: flex;
+  justify-content: center;
+  padding-top: 15px;
+  padding-bottom: 15px;
+  color: rgb(73, 73, 73);
+}
+#todo-list {
+  padding-left: 35px;
+  padding-top: 15px;
+  font-size: 20px;
+  width: 280px;
+}
+
+.test {
+  text-decoration: line-through;
+}
